@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0233-number-of-digit-one](https://github.com/trivenibiradar22/LeetCode/tree/master/0233-number-of-digit-one) |
 | [0258-add-digits](https://github.com/trivenibiradar22/LeetCode/tree/master/0258-add-digits) |
 | [0279-perfect-squares](https://github.com/trivenibiradar22/LeetCode/tree/master/0279-perfect-squares) |
+| [0319-bulb-switcher](https://github.com/trivenibiradar22/LeetCode/tree/master/0319-bulb-switcher) |
 | [0326-power-of-three](https://github.com/trivenibiradar22/LeetCode/tree/master/0326-power-of-three) |
 | [0335-self-crossing](https://github.com/trivenibiradar22/LeetCode/tree/master/0335-self-crossing) |
 | [0342-power-of-four](https://github.com/trivenibiradar22/LeetCode/tree/master/0342-power-of-four) |
@@ -1700,4 +1701,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [3500-minimum-cost-to-divide-array-into-subarrays](https://github.com/trivenibiradar22/LeetCode/tree/master/3500-minimum-cost-to-divide-array-into-subarrays) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/trivenibiradar22/LeetCode/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
